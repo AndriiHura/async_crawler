@@ -1,0 +1,22 @@
+[
+  "https://httpbin.org/get",
+  "https://httpbin.org/html",
+  "https://httpbin.org/json",
+  "https://httpbin.org/uuid",
+  "https://httpbin.org/headers",
+  "https://httpbin.org/ip",
+  "https://httpbin.org/status/204",
+  "https://httpbin.org/redirect/1",
+  "https://httpbin.org/status/400",
+  "https://httpbin.org/status/401",
+  "https://httpbin.org/status/403",
+  "https://httpbin.org/status/404",
+  "https://httpbin.org/status/405",
+  "https://httpbin.org/status/418",
+  "https://httpbin.org/status/500",
+  "https://httpbin.org/status/502",
+  "https://httpbin.org/status/503",
+  "https://this-domain-does-not-exist.invalid/",
+  "https://httpbin.org/delay/3?check=1",
+  "https://httpbin.org/delay/3?check=2"
+]
