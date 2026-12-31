@@ -94,7 +94,7 @@ wheels = [
 [[package]]
 name = "async-crawler"
 version = "0.1.0"
-source = { editable = "." }
+source = { virtual = "." }
 dependencies = [
     { name = "aiofiles" },
     { name = "aiohttp" },

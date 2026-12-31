@@ -16,7 +16,5 @@
   "https://httpbin.org/status/500",
   "https://httpbin.org/status/502",
   "https://httpbin.org/status/503",
-  "https://this-domain-does-not-exist.invalid/",
-  "https://httpbin.org/delay/3?check=1",
-  "https://httpbin.org/delay/3?check=2"
+  "https://this-domain-does-not-exist.invalid/"
 ]
