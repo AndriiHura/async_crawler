@@ -8,18 +8,19 @@ logger = logging.getLogger(__name__)
 
 
 class AsyncCrawler:
-    def __init__(self, max_concurrent: int = 10):
+    def __init__(self, max_concurrent: int = 10, read_timeout: float = 10):
         if not isinstance(max_concurrent, int) or max_concurrent <= 0:
             logger.warning("Inappropriate value for max_concurrent. Set to default max_concurrent = 10")
             max_concurrent = 10
 
         self.max_concurrent = max_concurrent
+        self.read_timeout = read_timeout
         self._session: aiohttp.ClientSession | None = None
         self._semaphore = asyncio.Semaphore(self.max_concurrent)
 
     async def fetch_url(self, url: str) -> str | None:
         if self._session is None or self._session.closed:
-            timeout = aiohttp.ClientTimeout(sock_connect=10, sock_read=10)
+            timeout = aiohttp.ClientTimeout(sock_connect=10, sock_read=self.read_timeout)
             self._session = aiohttp.ClientSession(timeout=timeout)
 
         try:
